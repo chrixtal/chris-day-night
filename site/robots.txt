@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://www.chris.com.tw/sitemap.xml
+Sitemap: https://www.chris.com.tw/main/wp-sitemap.xml

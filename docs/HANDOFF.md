@@ -1,22 +1,17 @@
 # 接手交接
 
-## 已產出
+## 現況（2026-11-29，v1.0）
 
-site/index.html、styles.css、app.js：雙面首頁、原創 CSS 主視覺、模式記憶、hash 分享、原生詳情對話框、手機版規則。
+- GitHub Pages 原型持續部署；正式站目標為 www.chris.com.tw 根目錄（DreamHost），WordPress 留在 /main 不動。
+- v1.0：移除 noindex、加 canonical／OG／robots.txt／sitemap.xml；夜面改為兩支影片（façade 點擊才載入 youtube-nocookie）與六個攝影平台連結；聯絡區（Email／LINE／電話點擊才顯示，防爬蟲）；微笑羊、雙芝生技標示 Chris 全案執行。
+- 已驗：tools/check.py、headless Chrome（切換、hash、上一頁、聯絡顯示、影片載入、320px 無溢出、無 JS 錯誤）。
+- 未驗：實機手機、螢幕閱讀器、音效實聽。
 
-## 尚未完成
+## 待補
 
-未推送至 GitHub；未變更可見度；未部署；未跑真實瀏覽器、螢幕閱讀器或效能測試。沒有完整案例獨立路由或攝影系列頁；不是先前 Astro 規劃的完整 MVP。
+1. 夜面高解析攝影精選（Drive 內僅有 300px 審片縮圖與手機照，不適合主視覺）。請放 12–20 張 JPG 到 Drive 資料夾「chris.com.tw 夜面精選」。
+2. 影片 g7hQS9Hn4s4 的正式標題與說明。
 
-## 接手順序
+## 部署
 
-1. 檢查 GitHub 當前檔案，避免覆蓋他人更動。
-2. 執行 tools/check.py，再開本機 HTTP server。
-3. 驗證日夜切換、重新載入、前進後退、模式 hash、localStorage 不可用、手機版及減少動態。
-4. 驗證 dialog Esc 關閉與焦點返回。
-5. 補真實授權照片、可公開案例及聯絡入口；禁止編造。
-6. 修正問題並取得寫入核准後整批推送。
-
-## 文件關係
-
-Notion v0.1 是產品方向，本檔為本套件實際交付狀態；有差異先記錄，不宣稱自動同步。
+上傳 site/ 內檔案至 /home/chrixtal/chris.com.tw/（根目錄），先備份根目錄原有 index／.htaccess；不得改動 /main。
