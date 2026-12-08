@@ -13,5 +13,5 @@ p=Path(__file__).resolve().parents[1]/'site'
 c=Checker(); c.feed((p/'index.html').read_text())
 assert len(c.ids)==len(set(c.ids)), 'Duplicate IDs'
 for u in c.local: assert (p/u).is_file(),u
-for f in ('index.html','styles.css','app.js'): assert (p/f).stat().st_size>0,f
+for f in ('index.html','hero/styles.css','hero/app.js'): assert (p/f).stat().st_size>0,f
 print('PASS: local assets, unique IDs, required files. Browser behavior NOT tested.')

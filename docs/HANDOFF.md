@@ -7,6 +7,14 @@
 - 已驗：tools/check.py、headless Chrome（切換、hash、上一頁、聯絡顯示、影片載入、320px 無溢出、無 JS 錯誤）。
 - 未驗：實機手機、螢幕閱讀器、音效實聽。
 
+## v1.1（2026-12-08）手機版改版
+
+- 同步正式站結構：首頁 CSS/JS 改放 site/hero/（與 DreamHost 一致），加入時段／星期主視覺照片 hero。
+- 手機（≤800px）：日夜切換縮成與導覽同級的小膠囊；header 兩列 sticky；大標題與文字疊在照片上；卡片與影像改橫向滑動；整頁高度約減半。
+- 已驗：tools/check.py、headless Chrome 320／390／1440 截圖、無水平溢出、無 JS 錯誤（以佔位圖測試）。
+- 未驗：實機手機、真實照片下的裁切位置（object-position 日 80%／夜 42%）。
+- 注意：site/hero/*.jpg 八張主視覺照片只在 DreamHost，尚未放入 repo；GitHub Pages 預覽會缺圖。部署時只覆蓋 index.html、hero/styles.css、hero/app.js，勿動照片與 /main。
+
 ## 待補
 
 1. 夜面高解析攝影精選（Drive 內僅有 300px 審片縮圖與手機照，不適合主視覺）。請放 12–20 張 JPG 到 Drive 資料夾「chris.com.tw 夜面精選」。
